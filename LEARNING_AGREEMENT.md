@@ -37,4 +37,4 @@ No comments at this stage.
 - **Name:** Abdul Karim
 - **Date:** 2026-12-22
 - **Version of the Learning Agreement that I read:** 20 December 2026, 5:58 AM
-- **Link to my repository:** https://github.com/code-with-abd/data-visualization-2026-2027.git
+- **Link to my repository:** https://github.com/code-with-abd/data-visualization-2026-2027
