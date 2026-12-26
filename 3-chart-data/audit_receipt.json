@@ -1,0 +1,10 @@
+{
+  "raw_historical_rows": 10239,
+  "raw_general_rows": 669,
+  "final_panel_rows": 10239,
+  "exact_duplicates_removed": 0,
+  "unmatched_unique_games": 0,
+  "flag_zero_tournaments_pos_earnings": 0,
+  "flag_zero_players_pos_earnings": 174,
+  "top_25_game_percent_offline_coverage": 1.0
+}
